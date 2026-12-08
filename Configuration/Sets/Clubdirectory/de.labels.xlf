@@ -3,237 +3,237 @@
   <file source-language="en" datatype="plaintext" original="EXT:clubdirectory/Configuration/Sets/Clubdirectory/labels.xlf" date="2026-10-30T12:00:00Z" product-name="clubdirectory" target-language="de">
     <header/>
     <body>
-      <trans-unit id="label">
+      <trans-unit id="label" approved="yes">
         <source>Club Directory</source>
-        <target state="needs-translation">Club Directory</target>
+        <target state="final">Vereinsverzeichnis</target>
       </trans-unit>
-      <trans-unit id="categories.clubdirectory">
+      <trans-unit id="categories.clubdirectory" approved="yes">
         <source>Clubdirectory</source>
-        <target state="needs-translation">Clubdirectory</target>
+        <target state="final">Vereinsdirectory</target>
       </trans-unit>
-      <trans-unit id="categories.clubdirectory.templates">
+      <trans-unit id="categories.clubdirectory.templates" approved="yes">
         <source>Templates</source>
-        <target state="needs-translation">Templates</target>
+        <target state="final">Templates</target>
       </trans-unit>
-      <trans-unit id="categories.clubdirectory.pages">
+      <trans-unit id="categories.clubdirectory.pages" approved="yes">
         <source>Pages</source>
-        <target state="needs-translation">Pages</target>
+        <target state="final">Seiten</target>
       </trans-unit>
-      <trans-unit id="categories.clubdirectory.settings">
+      <trans-unit id="categories.clubdirectory.settings" approved="yes">
         <source>Settings</source>
-        <target state="needs-translation">Settings</target>
+        <target state="final">Einstellungen</target>
       </trans-unit>
-      <trans-unit id="categories.clubdirectory.media">
+      <trans-unit id="categories.clubdirectory.media" approved="yes">
         <source>Image Sizes</source>
-        <target state="needs-translation">Image Sizes</target>
+        <target state="final">Bildgrößen</target>
       </trans-unit>
-      <trans-unit id="categories.clubdirectory.glossary2">
+      <trans-unit id="categories.clubdirectory.glossary2" approved="yes">
         <source>Glossary2</source>
-        <target state="needs-translation">Glossary2</target>
+        <target state="final">Glossar2</target>
       </trans-unit>
-      <trans-unit id="categories.clubdirectory.form">
+      <trans-unit id="categories.clubdirectory.form" approved="yes">
         <source>Club form</source>
-        <target state="needs-translation">Club form</target>
+        <target state="final">Vereinsformular</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.form.richText.enable">
+      <trans-unit id="settings.clubdirectory.form.richText.enable" approved="yes">
         <source>Enable rich text editor</source>
-        <target state="needs-translation">Enable rich text editor</target>
+        <target state="final">Rich-Text-Editor aktivieren</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.form.richText.enable">
+      <trans-unit id="settings.description.clubdirectory.form.richText.enable" approved="yes">
         <source>Use CKEditor 5 of EXT:rte_ckeditor for the rich text elements of the club form based on EXT:form. Requires EXT:rte_ckeditor.</source>
-        <target state="needs-translation">Use CKEditor 5 of EXT:rte_ckeditor for the rich text elements of the club form based on EXT:form. Requires EXT:rte_ckeditor.</target>
+        <target state="final">Benutzen Sie den CKEditor 5 von EXT:rte_ckeditor für die Rich-Textelemente des Vereinsformulars basierend auf EXT:form. Benötigt EXT:rte_ckeditor.</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.form.richText.elements">
+      <trans-unit id="settings.clubdirectory.form.richText.elements" approved="yes">
         <source>Rich text elements</source>
-        <target state="needs-translation">Rich text elements</target>
+        <target state="final">Rich-Textelemente</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.form.richText.translationsPath">
+      <trans-unit id="settings.clubdirectory.form.richText.translationsPath" approved="yes">
         <source>Translations of the rich text editor</source>
-        <target state="needs-translation">Translations of the rich text editor</target>
+        <target state="final">Übersetzungen des Rich-Text-Editors</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.form.richText.translationsPath">
+      <trans-unit id="settings.description.clubdirectory.form.richText.translationsPath" approved="yes">
         <source>Folder with the translations of CKEditor 5 (e.g. de.js). Empty: English user interface only.</source>
-        <target state="needs-translation">Folder with the translations of CKEditor 5 (e.g. de.js). Empty: English user interface only.</target>
+        <target state="final">Ordner mit den Übersetzungen von CKEditor 5 (z.B. de.js). Leer: Englische Benutzeroberfläche.</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.form.richText.elements">
+      <trans-unit id="settings.description.clubdirectory.form.richText.elements" approved="yes">
         <source>Comma separated identifiers of form elements, which get the rich text editor. Elements with "dataType: richText" in the form definition get it, too.</source>
-        <target state="needs-translation">Comma separated identifiers of form elements, which get the rich text editor. Elements with "dataType: richText" in the form definition get it, too.</target>
+        <target state="final">Durch Komma getrennte Bezeichner von Formularelementen, die den Rich-Text-Editor erhalten.</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.templateRootPath">
+      <trans-unit id="settings.clubdirectory.templateRootPath" approved="yes">
         <source>Templates</source>
-        <target state="needs-translation">Templates</target>
+        <target state="final">Templates</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.templateRootPath">
+      <trans-unit id="settings.description.clubdirectory.templateRootPath" approved="yes">
         <source>Path to template root</source>
-        <target state="needs-translation">Path to template root</target>
+        <target state="final">Pfad zum Template-Verzeichnis</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.partialRootPath">
+      <trans-unit id="settings.clubdirectory.partialRootPath" approved="yes">
         <source>Partials</source>
-        <target state="needs-translation">Partials</target>
+        <target state="final">Partials</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.partialRootPath">
+      <trans-unit id="settings.description.clubdirectory.partialRootPath" approved="yes">
         <source>Path to partial root</source>
-        <target state="needs-translation">Path to partial root</target>
+        <target state="final">Pfad zum Partial-Verzeichnis</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.layoutRootPath">
+      <trans-unit id="settings.clubdirectory.layoutRootPath" approved="yes">
         <source>Layouts</source>
-        <target state="needs-translation">Layouts</target>
+        <target state="final">Layouts</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.layoutRootPath">
+      <trans-unit id="settings.description.clubdirectory.layoutRootPath" approved="yes">
         <source>Path to layout root</source>
-        <target state="needs-translation">Path to layout root</target>
+        <target state="final">Pfad zum Layout-Root</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.storagePid">
+      <trans-unit id="settings.clubdirectory.storagePid" approved="yes">
         <source>Default storage PID</source>
-        <target state="needs-translation">Default storage PID</target>
+        <target state="final">Standard-Speicher-PID</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.storagePid">
+      <trans-unit id="settings.description.clubdirectory.storagePid" approved="yes">
         <source>Folder that stores all POIs</source>
-        <target state="needs-translation">Folder that stores all POIs</target>
+        <target state="final">Ordner, der alle POIs speichert</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.pidOfListPage">
+      <trans-unit id="settings.clubdirectory.pidOfListPage" approved="yes">
         <source>List Page</source>
-        <target state="needs-translation">List Page</target>
+        <target state="final">Listenseite</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.pidOfListPage">
+      <trans-unit id="settings.description.clubdirectory.pidOfListPage" approved="yes">
         <source>Page UID with clubdirectory plugin to show the list of clubs</source>
-        <target state="needs-translation">Page UID with clubdirectory plugin to show the list of clubs</target>
+        <target state="final">Seite UID mit Vereinsverzeichnis-Plugin, um die Liste der Vereine anzuzeigen</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.pidOfDetailPage">
+      <trans-unit id="settings.clubdirectory.pidOfDetailPage" approved="yes">
         <source>Pid of Detail Page</source>
-        <target state="needs-translation">Pid of Detail Page</target>
+        <target state="final">Pid of Detailseite</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.pidOfDetailPage">
+      <trans-unit id="settings.description.clubdirectory.pidOfDetailPage" approved="yes">
         <source>Page with detail page plugin</source>
-        <target state="needs-translation">Page with detail page plugin</target>
+        <target state="final">Seite mit Detailseiten-Plugin</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.pidOfSearchResults">
+      <trans-unit id="settings.clubdirectory.pidOfSearchResults" approved="yes">
         <source>Search Results Page</source>
-        <target state="needs-translation">Search Results Page</target>
+        <target state="final">Suchergebnisseite</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.pidOfSearchResults">
+      <trans-unit id="settings.description.clubdirectory.pidOfSearchResults" approved="yes">
         <source>Page UID with clubdirectory search plugin to show search results</source>
-        <target state="needs-translation">Page UID with clubdirectory search plugin to show search results</target>
+        <target state="final">Seite UID mit Vereinsverzeichnis-Suchplugin, um Suchergebnisse anzuzeigen</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.pidOfManagementPage">
+      <trans-unit id="settings.clubdirectory.pidOfManagementPage" approved="yes">
         <source>Management Page</source>
-        <target state="needs-translation">Management Page</target>
+        <target state="final">Verwaltungsseite</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.pidOfManagementPage">
+      <trans-unit id="settings.description.clubdirectory.pidOfManagementPage" approved="yes">
         <source>Page UID with clubdirectory management plugin to manage own clubs</source>
-        <target state="needs-translation">Page UID with clubdirectory management plugin to manage own clubs</target>
+        <target state="final">Seite UID mit dem Verwaltungsplugin zur Verwaltung eigener Vereine</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.pidOfMaps2Plugin">
+      <trans-unit id="settings.clubdirectory.pidOfMaps2Plugin" approved="yes">
         <source>Pid of Maps2 Plugins</source>
-        <target state="needs-translation">Pid of Maps2 Plugins</target>
+        <target state="final">Pid of Maps2 Plugins</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.pidOfMaps2Plugin">
+      <trans-unit id="settings.description.clubdirectory.pidOfMaps2Plugin" approved="yes">
         <source>Storage Page Uid of Maps2 Plugin</source>
-        <target state="needs-translation">Storage Page Uid of Maps2 Plugin</target>
+        <target state="final">Speicherseiten-Uid von Maps2 Plugin</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.userGroup">
+      <trans-unit id="settings.clubdirectory.userGroup" approved="yes">
         <source>Usergroup Uid</source>
-        <target state="needs-translation">Usergroup Uid</target>
+        <target state="final">Benutzergruppen-Uid</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.userGroup">
+      <trans-unit id="settings.description.clubdirectory.userGroup" approved="yes">
         <source>The user group allowed to create new clubs. This determines the rendering of the links to create a club and to list the own clubs, and of the list of own clubs.</source>
-        <target state="needs-translation">The user group allowed to create new clubs. This determines the rendering of the links to create a club and to list the own clubs, and of the list of own clubs.</target>
+        <target state="final">Die Benutzergruppe hat das Erstellen neuer Vereine erlaubt. Dies bestimmt die Darstellung der Links zur Gründung eines Vereins und zur Auflistung der eigenen Vereine sowie der Liste der eigenen Vereine.</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.pageBrowser.itemsPerPage">
+      <trans-unit id="settings.clubdirectory.pageBrowser.itemsPerPage" approved="yes">
         <source>Items per page for pagination</source>
-        <target state="needs-translation">Items per page for pagination</target>
+        <target state="final">Einträge pro Seite für die Paginierung</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.pageBrowser.itemsPerPage">
+      <trans-unit id="settings.description.clubdirectory.pageBrowser.itemsPerPage" approved="yes">
         <source>Number of results that needs to be shown on listing page</source>
-        <target state="needs-translation">Number of results that needs to be shown on listing page</target>
+        <target state="final">Anzahl der Ergebnisse, die auf der Listenseite angezeigt werden sollen</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.newUploadPath">
+      <trans-unit id="settings.clubdirectory.newUploadPath" approved="yes">
         <source>New upload path</source>
-        <target state="needs-translation">New upload path</target>
+        <target state="final">Neuer Upload-Pfad</target>
       </trans-unit>
-      <trans-unit id="settings.description.clubdirectory.newUploadPath">
+      <trans-unit id="settings.description.clubdirectory.newUploadPath" approved="yes">
         <source>Path for uploading assets for clubdirectory records</source>
-        <target state="needs-translation">Path for uploading assets for clubdirectory records</target>
+        <target state="final">Pfad zum Hochladen von Dateien für Vereinseinträge</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.list.image.width">
+      <trans-unit id="settings.clubdirectory.list.image.width" approved="yes">
         <source>List Image width</source>
-        <target state="needs-translation">List Image width</target>
+        <target state="final">Listenbild Breite</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.list.image.height">
+      <trans-unit id="settings.clubdirectory.list.image.height" approved="yes">
         <source>List Image height</source>
-        <target state="needs-translation">List Image height</target>
+        <target state="final">Listenbild Höhe</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.list.image.minWidth">
+      <trans-unit id="settings.clubdirectory.list.image.minWidth" approved="yes">
         <source>List Image minimum width</source>
-        <target state="needs-translation">List Image minimum width</target>
+        <target state="final">Minimale Breite des Bildes</target>
       </trans-unit>
-      <trans-unit id="settings.clubdirectory.list.image.minHeight">
+      <trans-unit id="settings.clubdirectory.list.image.minHeight" approved="yes">
         <source>List Image minimum height</source>
-        <target state="needs-translation">List Image minimum height</target>
+        <target state="final">Minimale Höhe des Bildes anzeigen</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.list.image.maxWidth">
         <source>List Image maximum width</source>
-        <target state="needs-translation">List Image maximum width</target>
+        <target state="translated">Max. Bild-Höhe in der Listenansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.list.image.maxHeight">
         <source>List Image maximum height</source>
-        <target state="needs-translation">List Image maximum height</target>
+        <target state="translated">Max. Bild-Höhe in der Listenansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.logo.width">
         <source>Show action logo width</source>
-        <target state="needs-translation">Show action logo width</target>
+        <target state="translated">Logo-Breite in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.logo.height">
         <source>Show action logo height</source>
-        <target state="needs-translation">Show action logo height</target>
+        <target state="translated">Logo-Höhe in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.logo.minWidth">
         <source>Show action logo minimum width</source>
-        <target state="needs-translation">Show action logo minimum width</target>
+        <target state="translated">Min Logo-Breite in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.logo.minHeight">
         <source>Show action logo minimum height</source>
-        <target state="needs-translation">Show action logo minimum height</target>
+        <target state="translated">Min. Logo-Höhe in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.logo.maxWidth">
         <source>Show action logo maximum width</source>
-        <target state="needs-translation">Show action logo maximum width</target>
+        <target state="translated">Max. Logo-Breite in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.logo.maxHeight">
         <source>Show action logo maximum height</source>
-        <target state="needs-translation">Show action logo maximum height</target>
+        <target state="translated">Max. Logo-Höhe in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.image.width">
         <source>Show Image width</source>
-        <target state="needs-translation">Show Image width</target>
+        <target state="translated">Bild-Breite in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.image.height">
         <source>Show Image height</source>
-        <target state="needs-translation">Show Image height</target>
+        <target state="translated">Bild-Höhe in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.image.minWidth">
         <source>Show Image minimum width</source>
-        <target state="needs-translation">Show Image minimum width</target>
+        <target state="translated">Min. Bild-Breite in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.image.minHeight">
         <source>Show Image minimum height</source>
-        <target state="needs-translation">Show Image minimum height</target>
+        <target state="translated">Min. Bild-Höhe in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.image.maxWidth">
         <source>Show Image maximum width</source>
-        <target state="needs-translation">Show Image maximum width</target>
+        <target state="translated">Max. Bild-Breite in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.show.image.maxHeight">
         <source>Show Image maximum height</source>
-        <target state="needs-translation">Show Image maximum height</target>
+        <target state="translated">Max. Bild-Höhe in der Detailansicht</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.glossary2.mergeNumbers">
         <source>Merge Numbers in Glossary</source>
-        <target state="needs-translation">Merge Numbers in Glossary</target>
+        <target state="translated">Zahlen in Glossar zusammenführen</target>
       </trans-unit>
       <trans-unit id="settings.clubdirectory.glossary2.showAllLink">
         <source>Show "All" Link in Glossary</source>
-        <target state="needs-translation">Show "All" Link in Glossary</target>
+        <target state="translated">"Alle"-Link im Glossar anzeigen</target>
       </trans-unit>
     </body>
   </file>
