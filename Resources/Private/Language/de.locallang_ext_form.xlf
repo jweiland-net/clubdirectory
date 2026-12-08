@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.0">
+  <file source-language="en" datatype="plaintext" original="messages" date="2026-11-17T12:00:00Z" product-name="clubdirectory" target-language="de">
+    <header/>
+    <body>
+      <trans-unit id="element.newClub.renderingOptions.submitButtonLabel" approved="yes">
+        <source>Submit</source>
+        <target state="final">Absenden</target>
+      </trans-unit>
+      <trans-unit id="element.club-data.properties.label" approved="yes">
+        <source>Club data</source>
+        <target state="final">Vereinsdaten</target>
+      </trans-unit>
+      <trans-unit id="element.club-data.renderingOptions.nextButtonLabel" approved="yes">
+        <source>Next page</source>
+        <target state="final">Nächste Seite</target>
+      </trans-unit>
+      <trans-unit id="element.title.properties.label" approved="yes">
+        <source>Title</source>
+        <target state="final">Titel</target>
+      </trans-unit>
+      <trans-unit id="element.title.properties.elementDescription" approved="yes">
+        <source>The title is mandatory</source>
+        <target state="final">Der Titel ist obligatorisch</target>
+      </trans-unit>
+      <trans-unit id="element.categories.properties.label" approved="yes">
+        <source>Categories</source>
+        <target state="final">Kategorien</target>
+      </trans-unit>
+      <trans-unit id="element.categories.properties.elementDescription" approved="yes">
+        <source>Please select the categories of the club.</source>
+        <target state="final">Bitte wählen Sie die Kategorien des Vereins aus.</target>
+      </trans-unit>
+      <trans-unit id="element.activity.properties.label" approved="yes">
+        <source>Activity</source>
+        <target state="final">Aktivität</target>
+      </trans-unit>
+      <trans-unit id="element.activity.properties.elementDescription" approved="yes">
+        <source>Describe the activities/goals of the club.</source>
+        <target state="final">Beschreiben Sie die Aktivitäten/Ziele des Vereins.</target>
+      </trans-unit>
+      <trans-unit id="element.description.properties.label" approved="yes">
+        <source>Description</source>
+        <target state="final">Beschreibung</target>
+      </trans-unit>
+      <trans-unit id="element.description.properties.elementDescription" approved="yes">
+        <source>Further descriptions</source>
+        <target state="final">Weitere Beschreibungen</target>
+      </trans-unit>
+      <trans-unit id="element.contact-person.properties.label" approved="yes">
+        <source>Contact person</source>
+        <target state="final">Ansprechpartner</target>
+      </trans-unit>
+      <trans-unit id="element.contact-person.properties.elementDescription" approved="yes">
+        <source>Enter the contact person of the club</source>
+        <target state="final">Geben Sie die Kontaktperson des Vereins ein</target>
+      </trans-unit>
+      <trans-unit id="element.contact-times.properties.label" approved="yes">
+        <source>Contact times</source>
+        <target state="final">Kontaktzeiten</target>
+      </trans-unit>
+      <trans-unit id="element.contact-times.properties.elementDescription" approved="yes">
+        <source>Specify the times when the contact person is available.</source>
+        <target state="final">Geben Sie die Zeiten an, wann die Kontaktperson zur Verfügung steht.</target>
+      </trans-unit>
+      <trans-unit id="element.email.properties.label" approved="yes">
+        <source>Email</source>
+        <target state="final">E-Mail</target>
+      </trans-unit>
+      <trans-unit id="element.email.properties.elementDescription" approved="yes">
+        <source>Enter the email address of the club or contact person.</source>
+        <target state="final">Geben Sie die E-Mail-Adresse des Vereins oder der Kontaktperson ein.</target>
+      </trans-unit>
+      <trans-unit id="element.website.properties.label" approved="yes">
+        <source>Website</source>
+        <target state="final">Webseite</target>
+      </trans-unit>
+      <trans-unit id="element.website.properties.elementDescription" approved="yes">
+        <source>If the club has a website, enter its complete address including https://.</source>
+        <target state="final">Wenn der Verein eine Webseite hat, geben Sie bitte die vollständige Adresse mit https://.</target>
+      </trans-unit>
+      <trans-unit id="element.members.properties.label" approved="yes">
+        <source>Members</source>
+        <target state="final">Mitglieder</target>
+      </trans-unit>
+      <trans-unit id="element.members.properties.elementDescription" approved="yes">
+        <source>Enter the number of members of the club.</source>
+        <target state="final">Geben Sie die Anzahl der Mitglieder des Vereins ein.</target>
+      </trans-unit>
+      <trans-unit id="element.club-home.properties.label" approved="yes">
+        <source>Club home</source>
+        <target state="final">Vereinshaus</target>
+      </trans-unit>
+      <trans-unit id="element.club-home.properties.elementDescription" approved="yes">
+        <source>Enter the name of the clubhouse if it exists.</source>
+        <target state="final">Geben Sie den Namen des Vereinshauses an, falls er existiert.</target>
+      </trans-unit>
+      <trans-unit id="element.district.properties.label" approved="yes">
+        <source>District</source>
+        <target state="final">Bezirk</target>
+      </trans-unit>
+      <trans-unit id="element.district.properties.prependOptionLabel" approved="yes">
+        <source>Please choose</source>
+        <target state="final">Bitte wählen</target>
+      </trans-unit>
+      <trans-unit id="element.address-1.properties.label" approved="yes">
+        <source>Address 1</source>
+        <target state="final">Adresse 1</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-title.properties.label" approved="yes">
+        <source>Address type</source>
+        <target state="final">Adresstyp</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-title.properties.elementDescription" approved="yes">
+        <source>Choose the address type of the club and add the address infos.</source>
+        <target state="final">Wählen Sie den Adresstyp des Vereins aus und fügen Sie die Adressinformationen hinzu.</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-title.properties.prependOptionLabel" approved="yes">
+        <source>Please choose</source>
+        <target state="final">Bitte wählen</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-title.properties.options.organizationAddress" approved="yes">
+        <source>Organization address</source>
+        <target state="final">Adresse der Organisation</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-title.properties.options.postAddress" approved="yes">
+        <source>Postal address</source>
+        <target state="final">Postadresse</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-title.properties.options.clubAddress" approved="yes">
+        <source>Club address</source>
+        <target state="final">Vereinsadresse</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-street.properties.label" approved="yes">
+        <source>Street</source>
+        <target state="final">Straße</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-house-number.properties.label" approved="yes">
+        <source>House number</source>
+        <target state="final">Hausnummer</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-zip.properties.label" approved="yes">
+        <source>Zip</source>
+        <target state="final">PLZ</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-city.properties.label" approved="yes">
+        <source>City</source>
+        <target state="final">Stadt</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-telephone.properties.label" approved="yes">
+        <source>Telephone</source>
+        <target state="final">Telefon</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-fax.properties.label" approved="yes">
+        <source>Fax</source>
+        <target state="final">Fax</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-barrier-free.properties.label" approved="yes">
+        <source>Barrier free</source>
+        <target state="final">Barrierefrei</target>
+      </trans-unit>
+      <trans-unit id="element.address-2.properties.label" approved="yes">
+        <source>Address 2</source>
+        <target state="final">Adresse 2</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-title.properties.label" approved="yes">
+        <source>Address type</source>
+        <target state="final">Adresstyp</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-title.properties.elementDescription" approved="yes">
+        <source>Enter a further address type of the club with all address infos.</source>
+        <target state="final">Geben Sie einen weiteren Adresstyp des Vereins mit allen Adressinformationen ein.</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-title.properties.prependOptionLabel" approved="yes">
+        <source>Please choose</source>
+        <target state="final">Bitte wählen</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-title.properties.options.organizationAddress" approved="yes">
+        <source>Organization address</source>
+        <target state="final">Adresse der Organisation</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-title.properties.options.postAddress" approved="yes">
+        <source>Postal address</source>
+        <target state="final">Postadresse</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-title.properties.options.clubAddress" approved="yes">
+        <source>Club address</source>
+        <target state="final">Vereinsadresse</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-street.properties.label" approved="yes">
+        <source>Street</source>
+        <target state="final">Straße</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-house-number.properties.label" approved="yes">
+        <source>House number</source>
+        <target state="final">Hausnummer</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-zip.properties.label" approved="yes">
+        <source>Zip</source>
+        <target state="final">PLZ</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-city.properties.label" approved="yes">
+        <source>City</source>
+        <target state="final">Stadt</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-telephone.properties.label" approved="yes">
+        <source>Telephone</source>
+        <target state="final">Telefon</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-fax.properties.label" approved="yes">
+        <source>Fax</source>
+        <target state="final">Fax</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-barrier-free.properties.label" approved="yes">
+        <source>Barrier free</source>
+        <target state="final">Barrierefrei</target>
+      </trans-unit>
+      <trans-unit id="element.address-3.properties.label" approved="yes">
+        <source>Address 3</source>
+        <target state="final">Adresse 3</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-title.properties.label" approved="yes">
+        <source>Address type</source>
+        <target state="final">Adresstyp</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-title.properties.elementDescription" approved="yes">
+        <source>Enter a further address type of the club with all address infos.</source>
+        <target state="final">Geben Sie einen weiteren Adresstyp des Vereins mit allen Adressinformationen ein.</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-title.properties.prependOptionLabel" approved="yes">
+        <source>Please choose</source>
+        <target state="final">Bitte wählen</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-title.properties.options.organizationAddress" approved="yes">
+        <source>Organization address</source>
+        <target state="final">Adresse der Organisation</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-title.properties.options.postAddress" approved="yes">
+        <source>Postal address</source>
+        <target state="final">Postadresse</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-title.properties.options.clubAddress" approved="yes">
+        <source>Club address</source>
+        <target state="final">Vereinsadresse</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-street.properties.label" approved="yes">
+        <source>Street</source>
+        <target state="final">Straße</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-house-number.properties.label" approved="yes">
+        <source>House number</source>
+        <target state="final">Hausnummer</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-zip.properties.label" approved="yes">
+        <source>Zip</source>
+        <target state="final">PLZ</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-city.properties.label" approved="yes">
+        <source>City</source>
+        <target state="final">Stadt</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-telephone.properties.label" approved="yes">
+        <source>Telephone</source>
+        <target state="final">Telefon</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-fax.properties.label" approved="yes">
+        <source>Fax</source>
+        <target state="final">Fax</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-barrier-free.properties.label" approved="yes">
+        <source>Barrier free</source>
+        <target state="final">Barrierefrei</target>
+      </trans-unit>
+      <trans-unit id="element.facebook.properties.label" approved="yes">
+        <source>Facebook</source>
+        <target state="final">Facebook</target>
+      </trans-unit>
+      <trans-unit id="element.facebook.properties.elementDescription" approved="yes">
+        <source>Enter the complete URL to Facebook including https://.</source>
+        <target state="final">Geben Sie die komplette URL zu Facebook ein, inklusive https://.</target>
+      </trans-unit>
+      <trans-unit id="element.twitter.properties.label" approved="yes">
+        <source>Twitter</source>
+        <target state="final">Twitter</target>
+      </trans-unit>
+      <trans-unit id="element.twitter.properties.elementDescription" approved="yes">
+        <source>Enter the complete URL to Twitter including https://.</source>
+        <target state="final">Geben Sie die komplette URL zu Twitter ein, inklusive https://.</target>
+      </trans-unit>
+      <trans-unit id="element.instagram.properties.label" approved="yes">
+        <source>Instagram</source>
+        <target state="final">Instagram</target>
+      </trans-unit>
+      <trans-unit id="element.instagram.properties.elementDescription" approved="yes">
+        <source>Enter the complete URL to Instagram including https://.</source>
+        <target state="final">Geben Sie die komplette URL zu Instagram inklusive https://.</target>
+      </trans-unit>
+      <trans-unit id="element.tags.properties.label" approved="yes">
+        <source>Tags</source>
+        <target state="final">Tags</target>
+      </trans-unit>
+      <trans-unit id="element.tags.properties.elementDescription" approved="yes">
+        <source>Enter further tags for the alphabetic list view.</source>
+        <target state="final">Geben Sie weitere Tags für die alphabetische Listenansicht ein.</target>
+      </trans-unit>
+      <trans-unit id="element.logo.properties.label" approved="yes">
+        <source>Logo</source>
+        <target state="final">Logo</target>
+      </trans-unit>
+      <trans-unit id="element.logo.properties.elementDescription" approved="yes">
+        <source>Upload the logo file (jpg, gif, png) in a square formatting. A new logo replaces the existing one.</source>
+        <target state="final">Laden Sie die Logo-Datei (jpg, gif, png) in einem quadratischen Format hoch. Ein neues Logo ersetzt das existierende Logo.</target>
+      </trans-unit>
+      <trans-unit id="element.image-1.properties.label" approved="yes">
+        <source>Image 1</source>
+        <target state="final">Bild 1</target>
+      </trans-unit>
+      <trans-unit id="element.image-1.properties.elementDescription" approved="yes">
+        <source>Upload an image file (jpg, gif, png). A new image replaces the existing one.</source>
+        <target state="final">Eine Bilddatei hochladen (jpg, gif, png). Ein neues Bild ersetzt das existierende Bild.</target>
+      </trans-unit>
+      <trans-unit id="element.image-2.properties.label" approved="yes">
+        <source>Image 2</source>
+        <target state="final">Bild 2</target>
+      </trans-unit>
+      <trans-unit id="element.image-2.properties.elementDescription" approved="yes">
+        <source>Upload an image file (jpg, gif, png). A new image replaces the existing one.</source>
+        <target state="final">Eine Bilddatei hochladen (jpg, gif, png). Ein neues Bild ersetzt das existierende Bild.</target>
+      </trans-unit>
+      <trans-unit id="element.image-3.properties.label" approved="yes">
+        <source>Image 3</source>
+        <target state="final">Bild 3</target>
+      </trans-unit>
+      <trans-unit id="element.image-3.properties.elementDescription" approved="yes">
+        <source>Upload an image file (jpg, gif, png). A new image replaces the existing one.</source>
+        <target state="final">Eine Bilddatei hochladen (jpg, gif, png). Ein neues Bild ersetzt das existierende Bild.</target>
+      </trans-unit>
+      <trans-unit id="element.map-positions.properties.label" approved="yes">
+        <source>Map positions</source>
+        <target state="final">Kartenpositionen</target>
+      </trans-unit>
+      <trans-unit id="element.map-positions.renderingOptions.previousButtonLabel" approved="yes">
+        <source>Previous page</source>
+        <target state="final">Vorherige Seite</target>
+      </trans-unit>
+      <trans-unit id="element.map-positions-description.properties.label" approved="yes">
+        <source>Check the positions</source>
+        <target state="final">Standort überprüfen</target>
+      </trans-unit>
+      <trans-unit id="element.map-positions-description.properties.text" approved="yes">
+        <source>Please check the position of each address on the map. Drag the marker to correct it.</source>
+        <target state="final">Bitte überprüfen Sie den Standort jeder Adresse auf der Karte. Ziehen Sie die Markierung, um sie zu korrigieren.</target>
+      </trans-unit>
+      <trans-unit id="element.address-1-position.properties.label" approved="yes">
+        <source>Position of address 1</source>
+        <target state="final">Standort der Adresse 1</target>
+      </trans-unit>
+      <trans-unit id="element.address-2-position.properties.label" approved="yes">
+        <source>Position of address 2</source>
+        <target state="final">Standort der Adresse 2</target>
+      </trans-unit>
+      <trans-unit id="element.address-3-position.properties.label" approved="yes">
+        <source>Position of address 3</source>
+        <target state="final">Standort der Adresse 3</target>
+      </trans-unit>
+      <trans-unit id="finisher.EmailToReceiver.subject" approved="yes">
+        <source>A club record was created or updated</source>
+        <target state="final">Ein Vereinseintrag wurde erstellt oder aktualisiert</target>
+      </trans-unit>
+      <trans-unit id="finisher.FlashMessage.messageBody" approved="yes">
+        <source>Thank you. The club will be published after it was checked by an administrator.</source>
+        <target state="final">Vielen Dank. Der Verein wird veröffentlicht, nachdem er von einem Administrator überprüft wurde.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
