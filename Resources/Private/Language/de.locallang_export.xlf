@@ -15,9 +15,9 @@
         <source>CSV-Export: Clubdirectory</source>
         <target state="final">Vereine exportieren</target>
       </trans-unit>
-      <trans-unit id="noPageAccess">
+      <trans-unit id="noPageAccess" approved="yes">
         <source>Please select a page or folder in the page tree, which you are allowed to access.</source>
-        <target state="needs-translation">Please select a page or folder in the page tree, which you are allowed to access.</target>
+        <target state="final">Bitte wählen Sie eine Seite oder einen Ordner im Seitenbaum, auf den Sie zugreifen dürfen.</target>
       </trans-unit>
     </body>
   </file>
